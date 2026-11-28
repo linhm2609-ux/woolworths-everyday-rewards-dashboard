@@ -4,7 +4,7 @@ Power BI dashboard on Woolworths Everyday Rewards loyalty data: KPIs, location i
 
 Portfolio project. Woolworths branding is used for illustration only; this project is not affiliated with or endorsed by Woolworths.
 
-Business questions
+Business questions:
 How is the loyalty programme performing overall (transactions, points earned and redeemed)?
 How does loyalty activity differ across store locations?
 What influences how many points members redeem (for example points earned or the type of redemption)?
