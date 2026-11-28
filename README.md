@@ -13,6 +13,7 @@ Page	What it shows	Main visuals
 Overview	Headline loyalty KPIs and trends	KPI cards, line charts, donut and pie charts, treemap, scatter chart, clustered bar chart, slicer
 Location Insights	How performance differs by location	KPI visual and cards, decomposition tree, clustered bar charts, line chart, slicer
 Key Influence	What drives the number of points redeemed	Key influencers visual, slicer
+
 Key findings
 Overall: 105.5K transactions and 772K points redeemed; 5.18% of transactions include a redemption.
 Location (Chatswood): points redeemed are 2.39% of points earned, below the 2.48% threshold (-3.76%). Chatswood contributes 9.18% of all points earned but only 8.84% of all points redeemed.
